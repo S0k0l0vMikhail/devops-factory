@@ -17,3 +17,10 @@ git commit -m "commit message"
 git remote add origin https://github.com/ваш_username/имя_репозитория.git
 git branch -M main
 git push -u origin main
+
+STEP-033 commit signature
+git config --global gpg.format ssh
+
+git config --global user.signingkey ~/.ssh/id_ed25519_*.pub // можно использовать тот же ключ или другой
+
+git config --global commit.gpgsign true
