@@ -5,3 +5,15 @@
 2. настройки автора и его емайл в git
 git config --global user.name "Ivan Petrov"
 git config --global user.email "ivan@example.com"
+
+3. основных консольных команд необходимых для публикации кода в github
+mkdir devops-factory
+cd devops-factory
+git init 
+nano README.md
+git add .
+git commit -m "commit message"
+
+git remote add origin https://github.com/ваш_username/имя_репозитория.git
+git branch -M main
+git push -u origin main
